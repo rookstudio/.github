@@ -9,9 +9,9 @@ manage games, mods, profiles and multiplayer from one application, without a man
 account. Games are startup modules, so the base launcher stays game-free and each ecosystem keeps
 its own behavior.
 
-> **Project status: active development.** Public releases exist and first-party integrations work,
-> but the platform architecture and extension contracts are still being stabilized. Public APIs,
-> module contracts and storage formats may change between releases. Read
+> **Project status: active development.** Public releases exist and the tested first-party paths
+> work, but the platform architecture and extension contracts are still being stabilized. Public
+> APIs, module contracts and storage formats may change between releases. Read
 > [Project status](https://github.com/rookstudio/rook/blob/main/STATUS.md) before relying on a
 > long-term compatibility claim.
 
