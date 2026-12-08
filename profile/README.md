@@ -11,8 +11,9 @@ its own behavior.
 
 > **Project status: active development.** Public releases exist and the tested first-party paths
 > work, but the platform architecture and extension contracts are still being stabilized. Public
-> APIs, module contracts and storage formats may change between releases. Read
-> [Project status](https://github.com/rookstudio/rook/blob/main/STATUS.md) before relying on a
+> APIs, module contracts and storage formats may change between releases. Read the
+> [repository README](https://github.com/rookstudio/rook) and
+> [known gaps](https://github.com/rookstudio/rook/blob/main/docs/known-gaps.md) before relying on a
 > long-term compatibility claim.
 
 ## Repositories
@@ -30,10 +31,10 @@ its own behavior.
 
 | I want to... | Go to |
 |---|---|
-| Play | [Download Rook](https://github.com/rookstudio/rook/releases/latest) and read the [support matrix](https://github.com/rookstudio/rook/blob/main/docs/support-matrix.md). |
-| Understand the project | [Project status](https://github.com/rookstudio/rook/blob/main/STATUS.md) and [vision](https://github.com/rookstudio/rook/blob/main/docs/vision.md). |
-| Build it | [Architecture](https://github.com/rookstudio/rook/blob/main/docs/architecture.md) and the [contributing guide](https://github.com/rookstudio/rook/blob/main/CONTRIBUTING.md). |
-| Extend it | [Module SDK](https://github.com/rookstudio/rook/blob/main/docs/module-sdk.md). External module development is experimental at this stage. |
+| Play | [Download Rook](https://github.com/rookstudio/rook/releases/latest) and read the [install guide](https://github.com/rookstudio/rook/blob/main/docs/install.md). |
+| Understand the project | The [repository README](https://github.com/rookstudio/rook) and [known gaps](https://github.com/rookstudio/rook/blob/main/docs/known-gaps.md). |
+| Build it | The [contributing guide](https://github.com/rookstudio/rook/blob/main/CONTRIBUTING.md) and the [module SDK](https://github.com/rookstudio/rook/blob/main/docs/module-sdk.md). |
+| Extend it | The [module SDK](https://github.com/rookstudio/rook/blob/main/docs/module-sdk.md). External module development is experimental at this stage. |
 
 ## Support
 
