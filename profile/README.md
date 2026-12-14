@@ -1,5 +1,7 @@
 # ROOK STUDIO
 
+Status: current · Owner: workspace · Read next: [../../docs-map.md](../../docs-map.md)
+
 Open-source infrastructure for gaming environments. Local-first. Modular. In active development.
 
 ## Rook
